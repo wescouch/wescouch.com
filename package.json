@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "glob": "^15.0.15",
     "sass-embedded": "^1.108.2",
     "vite": "^8.3.0"
   },
