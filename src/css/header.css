@@ -1,0 +1,95 @@
+body[data-page="home"] {
+    header {
+        transform: translateY(-100%);
+
+        &:has(a:focus-visible),
+        &.is-visible {
+            transform: translateY(0);
+        }
+    }
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    background: var(--color-almost-black);
+    color: var(--color-white);
+    width: 100%;
+    border-bottom: 1px solid var(--color-faded-white);
+    z-index: 2;
+    transition: transform 0.3s var(--transition-timing);
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2.5rem;
+    }
+    .header-logo-link {
+        &:hover,
+        &:focus-visible {
+            .header-logo {
+                fill: var(--color-frost);
+            }
+        }
+    }
+    .header-logo {
+        fill: white;
+        transition: fill 0.3s var(--transition-timing);
+    }
+    .header-nav {
+        display: flex;
+        gap: 2rem;
+        list-style-type: none;
+    }
+    .menu-item {
+        display: flex;
+        color: var(--color-white);
+        padding: 0.75rem 0;
+        border-bottom: 2px solid transparent;
+
+        &.is-current,
+        &:hover,
+        &:focus-visible {
+            color: var(--color-frost);
+        }
+        &.is-current {
+            border-bottom-color: var(--color-frost);
+        }
+    }
+}
+
+/* Skip Links */
+.skip-links {
+    left: 0;
+    position: absolute;
+    top: 0;
+
+    a {
+        border: 0;
+        clip: rect(0, 0, 0, 0);
+        height: 1px;
+        overflow: hidden;
+        position: absolute !important;
+        width: 1px;
+        word-wrap: normal !important;
+        transition: 0s;
+
+        &:focus-visible {
+            background: var(--color-white);
+            clip: auto !important;
+            align-items: center;
+            border: 3px solid var(--color-almost-black);
+            color: var(--color-almost-black);
+            display: flex;
+            font-size: 1rem;
+            font-weight: 600;
+            height: auto;
+            justify-content: center;
+            padding: 1rem;
+            text-decoration: none;
+            width: max-content;
+            z-index: 100000;
+        }
+    }
+}

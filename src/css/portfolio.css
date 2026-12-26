@@ -1,0 +1,39 @@
+/* Portfolio page */
+body[data-page="portfolio"] {
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+
+        @media (width >= 900px) {
+            gap: 5rem;
+        }
+    }
+}
+
+/* Portfolio inner pages */
+body[data-page="portfolio-inner"] {
+    #main {
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+
+            @media (width >= 900px) {
+                display: grid;
+                grid-template-columns: 450px 1fr;
+                gap: 3.125rem;
+            }
+
+        }
+        .intro-container {
+            @media (width >= 900px) {
+                position: sticky;
+                top: calc(var(--header-height) + 1rem);
+            }
+        }
+        p.small {
+            margin-top: 1rem;
+        }
+    }
+}

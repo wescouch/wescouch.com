@@ -1,0 +1,10 @@
+/* Imports */
+@import "./reset.css";
+@import "./view-transitions.scss";
+@import "./misc.css";
+@import "./typography.css";
+@import "./header.css";
+@import "./footer.css";
+@import "./home.css";
+@import "./about.css";
+@import "./portfolio.css";

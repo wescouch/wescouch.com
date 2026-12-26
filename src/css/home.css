@@ -1,0 +1,263 @@
+section {
+    background-color: var(--color-almost-black);
+    background: linear-gradient(to bottom, var(--color-almost-black) 0%, var(--color-black) 100%);
+}
+
+/* Hero */
+#hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        z-index: 1;
+    }
+
+    .hero-bkg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        --y-0:93%;--x-0:93%;--c-0:hsla(212,0%,0%,1);--x-1:26%;--c-1:hsla(212,0%,0%,1);--y-1:9%;--c-2:hsla(257,91%,27%,0.35);--y-2:79%;--x-2:15%;--x-3:40%;--c-3:hsla(212,100%,50%,0.5);--y-3:104%;--y-4:60%;--c-4:hsla(224,72%,36%,1);--x-4:0%;--y-5:37%;--x-5:92%;--c-5:hsla(248,52%,24%,1);--c-6:hsla(212,100%,50%,0.19);--y-6:16%;--x-6:101%;--x-7:90%;--y-7:13%;--c-7:hsla(227,98%,53%,1);--c-8:hsla(166,71%,60%,0.32);--x-8:104%;--y-8:56%;--x-9:97%;--c-9:hsla(219,83%,23%,0.18);--y-9:19%;background-color:hsla(305,0%,0%,1);background-image:radial-gradient(circle at var(--x-0) var(--y-0), var(--c-0) var(--s-start-0), transparent var(--s-end-0)),radial-gradient(circle at var(--x-1) var(--y-1), var(--c-1) var(--s-start-1), transparent var(--s-end-1)),radial-gradient(circle at var(--x-2) var(--y-2), var(--c-2) var(--s-start-2), transparent var(--s-end-2)),radial-gradient(circle at var(--x-3) var(--y-3), var(--c-3) var(--s-start-3), transparent var(--s-end-3)),radial-gradient(circle at var(--x-4) var(--y-4), var(--c-4) var(--s-start-4), transparent var(--s-end-4)),radial-gradient(circle at var(--x-5) var(--y-5), var(--c-5) var(--s-start-5), transparent var(--s-end-5)),radial-gradient(circle at var(--x-6) var(--y-6), var(--c-6) var(--s-start-6), transparent var(--s-end-6)),radial-gradient(circle at var(--x-7) var(--y-7), var(--c-7) var(--s-start-7), transparent var(--s-end-7)),radial-gradient(circle at var(--x-8) var(--y-8), var(--c-8) var(--s-start-8), transparent var(--s-end-8)),radial-gradient(circle at var(--x-9) var(--y-9), var(--c-9) var(--s-start-9), transparent var(--s-end-9));animation:hero-bkg-anim 10s linear infinite alternate;background-blend-mode:normal,normal,normal,normal,normal,normal,normal,normal,normal,normal;will-change:transform,opacity;contain:paint;
+    }
+    .hero-particles {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+/* Who Am I */
+#who-am-i {
+    .container {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 1.5625rem 6.25rem;
+
+        @media (width >= 900px) {
+            display: grid;
+            align-items: center;
+            grid-template-columns: 1fr 300px;
+        }
+    }
+
+    .bio-img {
+        width: 100%;
+        max-width: 300px;
+        margin: auto;
+        filter: grayscale(1);
+
+        &:hover {
+            filter: grayscale(0);
+        }
+    }
+}
+
+/* Technologies & Expertise */
+#technologies {
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+    .technologies-lists-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5625rem;
+
+        @media (width >= 900px) {
+            gap: 3.25rem;
+        }
+    }
+    .technologies-list-3,
+    .technologies-list-4 {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5625rem 2.5rem;
+
+        @media (width >= 900px) {
+            display: grid;
+            grid-template-columns: repeat( auto-fit, minmax(250px, 1fr) );
+        }
+    }
+    .technologies-list-3 {
+        .technology-icon {
+            width: 2rem;
+        }
+    }
+    .technology-icon {
+        fill: var(--color-frost);
+        width: 1.5rem;
+        height: auto;
+        margin-bottom: 0.625rem;
+    }
+}
+
+/* Stats */
+#stats {
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+
+        @media (width >= 900px) {
+            gap: 5rem;
+        }
+    }
+    .stats-rows {
+        display: flex;
+        flex-direction: column;
+
+        .stat-row {
+            border-top: 1px solid var(--color-faded-white);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+
+            &:last-child {
+                padding-bottom: 0;
+            }
+
+            @media (width >= 900px) {
+                display: grid;
+                grid-template-columns: 70% 1fr;
+                align-items: center;
+                padding-top: 2.5rem;
+                padding-bottom: 2.5rem;
+            }
+        }
+        .stat-number {
+            margin: 0;
+
+            @media (width >= 900px) {
+                order: 1;
+            }
+        }
+        .stat-arrow {
+            display: inline;
+            fill: var(--color-frost);
+            width: 0.66em;
+            flex-shrink: 0;
+        }
+    }
+}
+
+/* Timeline */
+#timeline {
+    overflow: hidden;
+
+    .timeline-container {
+        width: calc(100% + var(--side-buffer) * 2);
+        padding: 4rem var(--side-buffer) 2rem;
+        translate: calc(var(--side-buffer) * -1);
+        -webkit-mask: linear-gradient(to right, transparent, black calc(var(--side-buffer) * 2), black calc(100% - var(--side-buffer) * 2), transparent 100%) 0 0 / 100% 100% no-repeat;
+        mask: linear-gradient(to right, transparent, black calc(var(--side-buffer) * 2), black calc(100% - var(--side-buffer) * 2), transparent 100%) 0 0 / 100% 100% no-repeat;
+
+        @media (width >= 900px) {
+            padding-top: 5rem;
+        }
+        @media (width >= 1500px) {
+            --side-buffer: min(15rem, 10vw);
+        }
+    }
+    .timeline-track {
+        display: flex;
+        gap: 2rem;
+
+        @media (width >= 900px) {
+            gap: 5rem;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem 1rem;
+        }
+    }
+    .timeline-item {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        flex-shrink: 0;
+        text-align: center;
+        gap: 2rem;
+    }
+    .timeline-img-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 175px;
+        height: 125px;
+    }
+    .timeline-img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        max-height: 100%;
+    }
+}
+
+/* Examples */
+#examples {
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+    .portfolio-container {
+        grid-template-columns: repeat( auto-fit, minmax(165px, 1fr) );
+    }
+    .btns-container {
+        align-self: center;
+    }
+}
+
+/* Contact */
+#contact {
+    .contact-container {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+    .contact-logos-grid {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 1.5rem 2.5rem;
+        column-rule: 1px solid var(--color-faded-white);
+        row-rule: 1px solid var(--color-faded-white);
+        margin: auto;
+    }
+    .contact-link {
+        display: flex;
+        gap: 0.625rem;
+        font-size: 1.4rem;
+
+        &:hover,
+        &:focus-visible {
+            color: var(--color-white);
+        }
+    }
+    .contact-icon {
+        fill: currentColor;
+        width: 1.5rem;
+    }
+}
+
+
+
+/* Keyframes (no reduced motion only) */
+@media (prefers-reduced-motion: no-preference) {
+    /* Hero bkg anim */
+    @keyframes hero-bkg-anim {0%{--y-0:93%;--x-0:93%;--c-0:hsla(212,0%,0%,1);--s-start-0:14.489998991212337%;--s-end-0:72%;--x-1:26%;--c-1:hsla(212,0%,0%,1);--s-start-1:0%;--s-end-1:45%;--y-1:9%;--s-start-2:2.9253667596993065%;--s-end-2:22.388851682060018%;--c-2:hsla(257,91%,27%,0.35);--y-2:79%;--x-2:15%;--x-3:40%;--c-3:hsla(212,100%,50%,0.5);--s-start-3:3.985353824694249%;--s-end-3:47.580278608924694%;--y-3:104%;--y-4:60%;--s-start-4:2.391200382592061%;--s-end-4:29.307684556768592%;--c-4:hsla(224,72%,36%,1);--x-4:0%;--y-5:37%;--x-5:92%;--s-start-5:2.9253667596993065%;--s-end-5:22.388851682060018%;--c-5:hsla(248,52%,24%,1);--s-start-6:13.173642363290591%;--s-end-6:31.747336520355095%;--c-6:hsla(212,100%,50%,0.19);--y-6:16%;--x-6:101%;--x-7:90%;--y-7:13%;--c-7:hsla(227,98%,53%,1);--s-start-7:1%;--s-end-7:31%;--s-start-8:3.985353824694249%;--s-end-8:13.103042116379756%;--c-8:hsla(166,71%,60%,0.32);--x-8:104%;--y-8:56%;--x-9:97%;--c-9:hsla(219,83%,23%,0.18);--s-start-9:18.597054544690312%;--s-end-9:31%;--y-9:19%;}100%{--y-0:9%;--x-0:7%;--c-0:hsla(306,0%,0%,1);--s-start-0:2.391200382592061%;--s-end-0:43.902064173373226%;--x-1:96%;--c-1:hsla(306,0%,0%,1);--s-start-1:9%;--s-end-1:54.805582404585024%;--y-1:93%;--s-start-2:3%;--s-end-2:26.722813338714598%;--c-2:hsla(166,72%,60%,1);--y-2:103%;--x-2:-2%;--x-3:33%;--c-3:hsla(180,100%,50%,0.26);--s-start-3:2.391200382592061%;--s-end-3:32.0689540200964%;--y-3:82%;--y-4:81%;--s-start-4:4.40642490323111%;--s-end-4:37.23528104246256%;--c-4:hsla(212,88%,26%,0.58);--x-4:37%;--y-5:99%;--x-5:54%;--s-start-5:3%;--s-end-5:32.537089799783296%;--c-5:hsla(271,98%,53%,0.31);--s-start-6:6%;--s-end-6:42.501105312974815%;--c-6:hsla(262,100%,50%,0.15);--y-6:43%;--x-6:104%;--x-7:104%;--y-7:-16%;--c-7:hsla(298,36%,23%,1);--s-start-7:5%;--s-end-7:13.10107024898374%;--s-start-8:2.391200382592061%;--s-end-8:27.141813016850573%;--c-8:hsla(180,100%,50%,0.11);--x-8:97%;--y-8:30%;--x-9:78%;--c-9:hsla(219,83%,23%,0.59);--s-start-9:5%;--s-end-9:21.32164536610654%;--y-9:4%;}}@property --y-0{syntax:'<percentage>';inherits:false;initial-value:93%}@property --x-0{syntax:'<percentage>';inherits:false;initial-value:93%}@property --c-0{syntax:'<color>';inherits:false;initial-value:hsla(212,0%,0%,1)}@property --s-start-0{syntax:'<percentage>';inherits:false;initial-value:14.489998991212337%}@property --s-end-0{syntax:'<percentage>';inherits:false;initial-value:72%}@property --x-1{syntax:'<percentage>';inherits:false;initial-value:26%}@property --c-1{syntax:'<color>';inherits:false;initial-value:hsla(212,0%,0%,1)}@property --s-start-1{syntax:'<percentage>';inherits:false;initial-value:0%}@property --s-end-1{syntax:'<percentage>';inherits:false;initial-value:45%}@property --y-1{syntax:'<percentage>';inherits:false;initial-value:9%}@property --s-start-2{syntax:'<percentage>';inherits:false;initial-value:2.9253667596993065%}@property --s-end-2{syntax:'<percentage>';inherits:false;initial-value:22.388851682060018%}@property --c-2{syntax:'<color>';inherits:false;initial-value:hsla(257,91%,27%,0.35)}@property --y-2{syntax:'<percentage>';inherits:false;initial-value:79%}@property --x-2{syntax:'<percentage>';inherits:false;initial-value:15%}@property --x-3{syntax:'<percentage>';inherits:false;initial-value:40%}@property --c-3{syntax:'<color>';inherits:false;initial-value:hsla(212,100%,50%,0.5)}@property --s-start-3{syntax:'<percentage>';inherits:false;initial-value:3.985353824694249%}@property --s-end-3{syntax:'<percentage>';inherits:false;initial-value:47.580278608924694%}@property --y-3{syntax:'<percentage>';inherits:false;initial-value:104%}@property --y-4{syntax:'<percentage>';inherits:false;initial-value:60%}@property --s-start-4{syntax:'<percentage>';inherits:false;initial-value:2.391200382592061%}@property --s-end-4{syntax:'<percentage>';inherits:false;initial-value:29.307684556768592%}@property --c-4{syntax:'<color>';inherits:false;initial-value:hsla(224,72%,36%,1)}@property --x-4{syntax:'<percentage>';inherits:false;initial-value:0%}@property --y-5{syntax:'<percentage>';inherits:false;initial-value:37%}@property --x-5{syntax:'<percentage>';inherits:false;initial-value:92%}@property --s-start-5{syntax:'<percentage>';inherits:false;initial-value:2.9253667596993065%}@property --s-end-5{syntax:'<percentage>';inherits:false;initial-value:22.388851682060018%}@property --c-5{syntax:'<color>';inherits:false;initial-value:hsla(248,52%,24%,1)}@property --s-start-6{syntax:'<percentage>';inherits:false;initial-value:13.173642363290591%}@property --s-end-6{syntax:'<percentage>';inherits:false;initial-value:31.747336520355095%}@property --c-6{syntax:'<color>';inherits:false;initial-value:hsla(212,100%,50%,0.19)}@property --y-6{syntax:'<percentage>';inherits:false;initial-value:16%}@property --x-6{syntax:'<percentage>';inherits:false;initial-value:101%}@property --x-7{syntax:'<percentage>';inherits:false;initial-value:90%}@property --y-7{syntax:'<percentage>';inherits:false;initial-value:13%}@property --c-7{syntax:'<color>';inherits:false;initial-value:hsla(227,98%,53%,1)}@property --s-start-7{syntax:'<percentage>';inherits:false;initial-value:1%}@property --s-end-7{syntax:'<percentage>';inherits:false;initial-value:31%}@property --s-start-8{syntax:'<percentage>';inherits:false;initial-value:3.985353824694249%}@property --s-end-8{syntax:'<percentage>';inherits:false;initial-value:13.103042116379756%}@property --c-8{syntax:'<color>';inherits:false;initial-value:hsla(166,71%,60%,0.32)}@property --x-8{syntax:'<percentage>';inherits:false;initial-value:104%}@property --y-8{syntax:'<percentage>';inherits:false;initial-value:56%}@property --x-9{syntax:'<percentage>';inherits:false;initial-value:97%}@property --c-9{syntax:'<color>';inherits:false;initial-value:hsla(219,83%,23%,0.18)}@property --s-start-9{syntax:'<percentage>';inherits:false;initial-value:18.597054544690312%}@property --s-end-9{syntax:'<percentage>';inherits:false;initial-value:31%}@property --y-9{syntax:'<percentage>';inherits:false;initial-value:19%}
+}

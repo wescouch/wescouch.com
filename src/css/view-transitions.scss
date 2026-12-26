@@ -1,0 +1,38 @@
+@media (prefers-reduced-motion: no-preference) {
+    // Note: global @view-transition is set in <head> inline style to fix cross-document view transitions
+
+    /* View Transition - Portfolio images */
+    $portfolio_items: 
+    hyperscience,
+    sprouts-farmers-market,
+    ipro,
+    larson-air-conditioning,
+    donley-ac-plumbing,
+    blue-flame-heating-air-electric,
+    aristocrat-neptunes-gold,
+    bank34,
+    cubex,
+    salons-by-jc,
+    bard-wavelinq,
+    answer-1,
+    anticus,
+    barros-pizza,
+    love-your-limbs,
+    supershuttle,
+    execucar,
+    cerkl,
+    red-whale,
+    couchwood,
+    priscilla-paclik-jewelry,
+    fe-y-obra,
+    this-goddess-rocks,
+    the-left-wing-gazette,
+    sheffey-realty,
+    object-health,
+    frank-carpenter-realty
+    ;
+
+    @each $portfolio_item in $portfolio_items {
+        .portfolio-img[data-portfolio-item="#{$portfolio_item}"] { view-transition-name: #{$portfolio_item}; }
+    }
+}
