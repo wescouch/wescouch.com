@@ -386,7 +386,7 @@
         // Inject main script after the page loads
         window.addEventListener('load', function() {
             const script = document.createElement('script');
-            script.src = './src/js/main.js';
+            script.src = './js/main.js';
             script.async = false;
             script.onerror = function() {
                 console.error('Failed to load script!');
