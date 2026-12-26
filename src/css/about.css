@@ -1,0 +1,13 @@
+body[data-page="about"] {
+    #main {
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+
+            @media (width >= 900px) {
+                gap: 6.25rem;
+            }
+        }
+    }
+}

@@ -1,0 +1,100 @@
+/* Typography */
+h1,.h1,h2,.h2,h3,.h3,h4,.h4,h5,.h5,h6,.h6 {
+    color: var(--color-frost);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+}
+h1,.h1 {
+    font-size: 3rem;
+
+    @media (width >= 900px) {
+        font-size: 3.75rem;
+    }
+}
+h2,.h2 {
+    font-size: 2rem;
+
+    @media (width >= 900px) {
+        font-size: 3rem;
+    }
+}
+h3,.h3 {
+    font-size: 1.8rem;
+
+    @media (width >= 900px) {
+        font-size: 2.4rem;
+    }
+}
+h4,.h4 {
+    font-size: 1.6rem;
+
+    @media (width >= 900px) {
+        font-size: 2rem;
+    }
+}
+h5,.h5 {
+    font-size: 1.4rem;
+
+    @media (width >= 900px) {
+        font-size: 1.5rem;
+    }
+}
+h6,.h6 {
+    font-size: 1.25rem;
+}
+
+p {
+    font-size: 1.25rem;
+
+    &.small {
+        font-size: 0.75rem;
+    }
+}
+
+/* Links */
+a {
+    color: var(--color-frost);
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s var(--transition-timing);
+}
+
+/* Buttons */
+.theme-btn {
+    font-size: 1rem;
+    padding: 0.875rem 1rem;
+}
+.filled-btn {
+    background: var(--color-frost);
+    color: var(--color-almost-black);
+    border: 1px solid var(--color-frost);
+
+    &:hover,
+    &:focus-visible {
+        background: transparent;
+        color: var(--color-frost);
+    }
+}
+.outline-btn {
+    border: 1px solid currentColor;
+
+    &:hover,
+    &:focus-visible {
+        background: var(--color-frost);
+        color: var(--color-almost-black);
+        border-color: var(--color-frost);
+    }
+}
+.btns-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+}
+
+/* Main-only typography */
+#main {
+    ul {
+        padding-left: 1.25rem;
+    }
+}

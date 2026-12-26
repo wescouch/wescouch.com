@@ -1,0 +1,18 @@
+# Wes Couch
+
+> Wes Couch is a Senior Web Developer specializing in modern front-end development, custom website/webapp solutions, and high-performance websites.
+
+## Pages
+
+- [Home](https://wescouch.com/): Wes Couch is a Senior Web Developer specializing in modern front-end development, custom website/webapp solutions, and high-performance websites.
+- [About](https://wescouch.com/about/): Learn more about Wes Couch, including partnering with many different teams to develop and improve digital experiences for organizations.
+- [Portfolio](https://wescouch.com/portfolio/): View Wes Couch's full portfolio that highlights some of the work, showcases the challenges, and describes the solutions created.
+
+## Last modified date
+
+- Last-Modified: 2026-12-26
+
+## Bot Access Policy
+
+User-Agent: *
+Allow: /
