@@ -382,18 +382,19 @@
         </div>
     </footer>
 
-    <script>
+    <script async id='wescouch-main' src="./src/js/main.js"></script>
+    <!-- <script>
         // Inject main script after the page loads
         window.addEventListener('load', function() {
             const script = document.createElement('script');
-            script.src = './js/main.js';
+            script.src = './src/js/main.js';
             script.async = false;
             script.onerror = function() {
                 console.error('Failed to load script!');
             };
             document.body.appendChild(script);
         });
-    </script>
+    </script> -->
 </body>
 
 </html>
