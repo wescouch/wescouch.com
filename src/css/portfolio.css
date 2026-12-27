@@ -1,6 +1,6 @@
 /* Portfolio page */
 body[data-page="portfolio"] {
-    .wrapper {
+    .page-wrapper {
         display: flex;
         flex-direction: column;
         gap: 2.5rem;
@@ -17,12 +17,11 @@ body[data-page="portfolio-inner"] {
         .container {
             display: flex;
             flex-direction: column;
-            gap: 2.5rem;
+            gap: 2.5rem 5rem;
 
             @media (width >= 900px) {
                 display: grid;
                 grid-template-columns: 450px 1fr;
-                gap: 3.125rem;
             }
 
         }
