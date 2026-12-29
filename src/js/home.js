@@ -66,7 +66,7 @@ if (!prefersReducedMotion) {
         color: '#006daa',
         lineShape: 'cube',
         range: 1500,
-        proximity: 100,
+        proximity: 115,
         maxSpeed: 0.15,
         minSpeed: 0.05,
     })
@@ -88,8 +88,7 @@ if (!prefersReducedMotion) {
         ease: 'none',
         scrollTrigger: {
             trigger: '#timeline',
-            // start: 'center center',
-            start: (window.innerWidth > 900 ? 'center center' : 'bottom bottom'),
+            start: 'bottom bottom',
             end: () => `+=${timelineXDistance()}`,
             pin: true,
             pinSpacing: true,
