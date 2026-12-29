@@ -83,6 +83,11 @@ if (!prefersReducedMotion) {
         return timelineContainer.scrollWidth - timelineContainer.clientWidth + sideBuffer //Accounting for var(side-buffer)
     }
 
+    // Set up ScrollTrigger to not recalculate start/end values when mobile browser bars change show/hide
+    ScrollTrigger.config({
+        ignoreMobileResize: true,
+    });
+
     gsap.to('.timeline-track', {
         x: () => -timelineXDistance(),
         ease: 'none',
