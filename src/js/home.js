@@ -66,7 +66,7 @@ if (!prefersReducedMotion) {
         color: '#006daa',
         lineShape: 'cube',
         range: 1500,
-        proximity: 115,
+        proximity: 150,
         maxSpeed: 0.15,
         minSpeed: 0.05,
     })
@@ -88,11 +88,12 @@ if (!prefersReducedMotion) {
         ease: 'none',
         scrollTrigger: {
             trigger: '#timeline',
-            start: 'bottom bottom',
+            start: (window.innerWidth > 900 ? 'center center' : 'bottom bottom'),
             end: () => `+=${timelineXDistance()}`,
             pin: true,
             pinSpacing: true,
             scrub: 1, //Seconds to "catch up" to the anim on scroll
+            markers: true,
         }
     });
 }
