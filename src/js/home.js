@@ -72,7 +72,7 @@ if (!prefersReducedMotion) {
     })
 
     /*
-    * Timeline - Horizontal scroll
+    * Timeline - Horizontal scroll (desktop only)
     *
     */
     const sideBufferRaw = getComputedStyle(timelineContainer).getPropertyValue('padding-right')
@@ -83,22 +83,18 @@ if (!prefersReducedMotion) {
         return timelineContainer.scrollWidth - timelineContainer.clientWidth + sideBuffer //Accounting for var(side-buffer)
     }
 
-    // Set up ScrollTrigger to not recalculate start/end values when mobile browser bars change show/hide
-    ScrollTrigger.config({
-        ignoreMobileResize: true,
-    });
-
-    gsap.to('.timeline-track', {
-        x: () => -timelineXDistance(),
-        ease: 'none',
-        scrollTrigger: {
-            trigger: '#timeline',
-            start: (window.innerWidth > 900 ? 'center center' : 'bottom bottom'),
-            end: () => `+=${timelineXDistance()}`,
-            pin: true,
-            pinSpacing: true,
-            scrub: 1, //Seconds to "catch up" to the anim on scroll
-            markers: true,
-        }
-    });
+    if (window.innerWidth > 900) {
+        gsap.to('.timeline-track', {
+            x: () => -timelineXDistance(),
+            ease: 'none',
+            scrollTrigger: {
+                trigger: '#timeline',
+                start: 'center center',
+                end: () => `+=${timelineXDistance()}`,
+                pin: true,
+                pinSpacing: true,
+                scrub: 1, //Seconds to "catch up" to the anim on scroll
+            }
+        });
+    }
 }
